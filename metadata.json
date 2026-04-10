@@ -1,0 +1,5 @@
+{
+  "name": "DroidSim OS",
+  "description": "A mobile OS simulation featuring a 4x3 home screen widget, real-time notifications, and essential phone functions.",
+  "requestFramePermissions": ["notifications"]
+}

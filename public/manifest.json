@@ -1,0 +1,21 @@
+{
+  "short_name": "DroidSim",
+  "name": "DroidSim Mobile OS",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/droid/192/192",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://picsum.photos/seed/droid/512/512",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#000000",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "description": "A mobile OS simulation with widgets and notifications."
+}
